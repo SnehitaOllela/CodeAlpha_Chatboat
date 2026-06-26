@@ -49,6 +49,3 @@ Bot: Goodbye! Have a nice day.
 ## Output
 - Responds to predefined user messages.
 - Ends the chat when the user types "bye".
-
-## Author
-Your Name
